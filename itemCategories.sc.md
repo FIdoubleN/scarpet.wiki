@@ -24,6 +24,7 @@ Run the following commands in-game:
   ]
 }
 </b>
+<br>
 "categories" and "colors" objects are optional, order doesn't matter.
 - ```/export <destinationFile> <from_pos> <to_pos>``` - Export item categories <em>shared/categories/</em> directory as JSON file.
 - ```/create_folders``` - Utility for creating the <em>shared/categories/</em> directory.

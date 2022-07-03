@@ -5,13 +5,12 @@
 
 # How to install
 
-<p>Run the following commands in-game:</p>
-- <p>```/carpet scriptsAppStore ???```</p>
-- <p>```/script download itemCategories.sc```</p>
+Run the following commands in-game:
+- ```/carpet scriptsAppStore ???```
+- ```/script download itemCategories.sc```
 
 
 # Commands
-<p>
 ```/help``` - Print usage.
 ```/import <sourceFile> [<container>] [<shulkerFillLevel>] [<itemCount>]``` - Import item categories from JSON file. Reads files from <em>shared/categories/</em> directory. File should follow this structure:
 <b>
@@ -28,4 +27,3 @@
 "categories" and "colors" objects are optional, order doesn't matter.
 ```/export <destinationFile> <from_pos> <to_pos>``` - Export item categories <em>shared/categories/</em> directory as JSON file.
 ```/create_folders``` - Utility for creating the <em>shared/categories/</em> directory.
-</p>

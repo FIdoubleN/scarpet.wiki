@@ -28,3 +28,8 @@ Run the following commands in-game:
 
 - ```/export <destinationFile> <from_pos> <to_pos>``` - Export item categories *shared/categories/* directory as JSON file. Place items into shulker boxes and place shulker boxes down in a 1x1 row. One category may stretch across multiple shulker boxes. Colors of shulker boxes are used to detect where categories start and end, however, colors may be reused. Only the color changing to start a new category matters, not which color is used or which colors have already been used.
 - ```/create_folders``` - Utility for creating the *shared/categories/* directory.
+
+# Example Categories
+
+- [example_minimal.json](https://github.com/FIdoubleN/scarpet/blob/main/resources/itemCategories/example_minimal.json)
+- [example_all_stackables.json](https://github.com/FIdoubleN/scarpet/blob/main/resources/itemCategories/example_all_stackables.json)

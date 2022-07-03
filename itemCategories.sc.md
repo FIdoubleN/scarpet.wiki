@@ -6,8 +6,8 @@ Script for quickly importing and exporting item categories to/from JSON files.
 # How to install
 
 Run the following commands in-game:
-- ```/carpet scriptsAppStore ???```
-- ```/script download itemCategories.sc```
+- `/carpet scriptsAppStore ???`
+- `/script download itemCategories.sc`
 
 
 # Commands

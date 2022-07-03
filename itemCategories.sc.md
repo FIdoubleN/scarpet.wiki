@@ -11,8 +11,8 @@ Run the following commands in-game:
 
 
 # Commands
-```/help``` - Print usage.
-```/import <sourceFile> [<container>] [<shulkerFillLevel>] [<itemCount>]``` - Import item categories from JSON file. Reads files from <em>shared/categories/</em> directory. File should follow this structure:
+- ```/help``` - Print usage.
+- ```/import <sourceFile> [<container>] [<shulkerFillLevel>] [<itemCount>]``` - Import item categories from JSON file. Reads files from <em>shared/categories/</em> directory. File should follow this structure:
 <b>
 {
   "categories": ["Category 1", "Category 2", "Category 3", ...],
@@ -25,5 +25,5 @@ Run the following commands in-game:
 }
 </b>
 "categories" and "colors" objects are optional, order doesn't matter.
-```/export <destinationFile> <from_pos> <to_pos>``` - Export item categories <em>shared/categories/</em> directory as JSON file.
-```/create_folders``` - Utility for creating the <em>shared/categories/</em> directory.
+- ```/export <destinationFile> <from_pos> <to_pos>``` - Export item categories <em>shared/categories/</em> directory as JSON file.
+- ```/create_folders``` - Utility for creating the <em>shared/categories/</em> directory.

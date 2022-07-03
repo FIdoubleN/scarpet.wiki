@@ -1,13 +1,15 @@
 # Info
-Script for quickly importing and exporting item categories to/from JSON files.
+<p>Script for quickly importing and exporting item categories to/from JSON files.</p>
 
 # How to install
+<p>
 Run the following commands in-game:
-
-- /carpet scriptsAppStore ???
-- /script download itemCategories.sc
+- ```/carpet scriptsAppStore ???```
+- ```/script download itemCategories.sc```
+</p>
 
 # Commands
+<p>
 ```/help``` - Print usage.
 ```/import <sourceFile> [<container>] [<shulkerFillLevel>] [<itemCount>]``` - Import item categories from JSON file. Reads files from <em>shared/categories/</em> directory. File should follow this structure:
 <b>
@@ -24,3 +26,4 @@ Run the following commands in-game:
 "categories" and "colors" objects are optional, order doesn't matter.
 ```/export <destinationFile> <from_pos> <to_pos>``` - Export item categories <em>shared/categories/</em> directory as JSON file.
 ```/create_folders``` - Utility for creating the <em>shared/categories/</em> directory.
+</p>

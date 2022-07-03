@@ -11,18 +11,18 @@ Run the following commands in-game:
 
 
 # Commands
-- ```/help``` - Print usage.
-- ```/import <sourceFile> [<container>] [<shulkerFillLevel>] [<itemCount>]``` - Import item categories from JSON file. Reads files from *shared/categories/* directory. File should follow this structure:
+- `/help` - Print usage.
+- `/import <sourceFile> [<container>] [<shulkerFillLevel>] [<itemCount>]` - Import item categories from JSON file. Reads files from *shared/categories/* directory. File should follow this structure:
 
 `{
-  "categories": ["Category 1", "Category 2", "Category 3", ...],
-  "colors": ["color of category 1", "color of category 2", "color of category 3", ...],
-  "items": [
-    ["Item 1 of category 1", "Item 2 of category 1", ...],
-    ["Item 1 of category 2", ...],
-    ...
-  ]
-}`
+`  "categories": ["Category 1", "Category 2", "Category 3", ...],`
+`  "colors": ["color of category 1", "color of category 2", "color of category 3", ...],`
+`  "items": [`
+`    ["Item 1 of category 1", "Item 2 of category 1", ...],`
+`    ["Item 1 of category 2", ...],`
+`    ...`
+`  ]`
+`}`
 
 "categories" and "colors" objects are optional, order doesn't matter.
 

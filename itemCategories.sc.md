@@ -12,7 +12,7 @@ Run the following commands in-game:
 
 # Commands
 - `/help` - Print usage.
-- `/import <sourceFile> [<container>] [<shulkerFillLevel>] [<itemCount>]` - Import item categories from JSON file. Reads files from *shared/categories/* directory. File should follow this structure:
+- `/import <sourceFile> [<container>] [<shulkerFillLevel>] [<itemCount>]` - Imports item categories from JSON file. Reads files from *shared/categories/* directory. File should follow this structure:
 ```JSON
   {
     "categories": ["Category 1", "Category 2", "Category 3", ...],
@@ -26,7 +26,7 @@ Run the following commands in-game:
 ```
 "categories" and "colors" objects are optional, order doesn't matter.
 
-- ```/export <destinationFile> <from_pos> <to_pos>``` - Export item categories to *shared/categories/* directory as JSON file. Place items into shulker boxes and place shulker boxes down in a 1x1 row. One category may stretch across multiple shulker boxes. Colors of shulker boxes are used to detect where categories start and end, however, colors may be reused. Only the color changing to start a new category matters, not which color is used or which colors have already been used.
+- ```/export <destinationFile> <from_pos> <to_pos>``` - Exports item categories to *shared/categories/* directory as JSON file. Place items into shulker boxes and place shulker boxes down in a 1x1 row, with the first box at from_pos and the last box at to_pos. One category may stretch across multiple shulker boxes. Colors of shulker boxes are used to detect where categories start and end, however, colors may be reused. Only the color changing to start a new category matters, not which color is used or which colors have already been used. Set category names by renaming the boxes, note that if a category streches across multiple boxes, only the name of the first box of that category is used.
 - ```/create_folders``` - Utility for creating the *shared/categories/* directory.
 
 # Example Category Layouts
